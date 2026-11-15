@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+*.key
+credentials*.json
+
+# File nhị phân lớn trong cầu nối (chỉ commit prompt/script/metadata)
+_bridge/to_notebook/**/*.pdf
+_bridge/flow_assets/**/*.mp4
+_bridge/flow_assets/**/*.mov
+_bridge/flow_assets/**/*.webm
+_bridge/colab_jobs/**/*.npz
+_bridge/colab_jobs/**/*.h5
+
+# Media thô
+*.mp4
+*.mov
+*.wav
