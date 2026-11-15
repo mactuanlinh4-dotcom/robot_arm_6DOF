@@ -1,0 +1,47 @@
+{
+  "device": "cuda (NVIDIA GeForce RTX 2050)",
+  "mujoco_version": "3.17.0",
+  "standard_training_steps": 40000,
+  "standard_training_time_s": 353.5,
+  "reward_hacking_training_steps": 12000,
+  "reward_hacking_training_time_s": 56.6,
+  "random_baseline": {
+    "mean_final_dist_mm": 265.9,
+    "std_final_dist_mm": 111.46,
+    "mean_min_dist_mm": 219.32,
+    "mean_joint_vel_rad_s": 0.323,
+    "mean_jerk_sq": 3.9785,
+    "mean_episode_reward": -144.67,
+    "reach_25mm_rate_pct": 5.0
+  },
+  "reward_hacking_policy": {
+    "mean_final_dist_mm": 266.14,
+    "std_final_dist_mm": 113.63,
+    "mean_min_dist_mm": 218.54,
+    "mean_joint_vel_rad_s": 0.061,
+    "mean_jerk_sq": 0.0,
+    "mean_episode_reward": -100.89,
+    "reach_25mm_rate_pct": 0.0
+  },
+  "standard_sac_policy": {
+    "mean_final_dist_mm": 84.05,
+    "std_final_dist_mm": 29.67,
+    "mean_min_dist_mm": 70.76,
+    "mean_joint_vel_rad_s": 0.242,
+    "mean_jerk_sq": 0.0152,
+    "mean_episode_reward": -47.08,
+    "reach_25mm_rate_pct": 5.0
+  },
+  "fixed_target_demo": {
+    "target_m": [
+      0.25,
+      0.45,
+      0.42
+    ],
+    "standard_final_dist_mm": 47.85,
+    "standard_min_dist_mm": 47.85,
+    "hacking_final_dist_mm": 403.09,
+    "standard_mean_vel_rad_s": 0.283,
+    "hacking_mean_vel_rad_s": 0.065
+  }
+}

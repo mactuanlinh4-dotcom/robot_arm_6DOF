@@ -9,7 +9,7 @@
 
 | Task | Tiêu đề | Phòng đang giữ | Trạng thái | Phiếu mở | Cập nhật |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| EP01 | Huấn luyện AI (RL) điều khiển Cánh tay Robot 6 DOF (UR5e) trong MuJoCo & ROS 2 | `03_tech_demo` | `REVIEW_NEEDED` (Spec v1.0 đã bàn giao Kỹ thuật) | 0 | 2026-11-15 |
+| EP01 | Huấn luyện AI (RL) điều khiển Cánh tay Robot 6 DOF (UR5e) trong MuJoCo & ROS 2 | `04_media_prod` | `REVIEW_NEEDED` (Demo Package v1.0 đã bàn giao Media) | 0 | 2026-11-15 |
 
 ## Cột Kanban
 
@@ -21,12 +21,13 @@
 - `EP01` — Brief: [EP01_brief.md](../01_strategy/EP01_brief.md) (`APPROVED`, v1.0)
 
 ### 02_rnd
-- `EP01` — Tech Spec: [EP01_spec.md](../02_rnd/EP01_spec.md) (`REVIEW_NEEDED`, v1.0)
+- `EP01` — Tech Spec: [EP01_spec.md](../02_rnd/EP01_spec.md) (`APPROVED`, v1.0)
 
 ### 03_tech_demo
-- `EP01` — Đang chờ Pull Check Spec & triển khai code MuJoCo + Colab + ROS 2
+- `EP01` — Demo Package: [EP01_demo_package.md](../03_tech_demo/EP01/EP01_demo_package.md) (`REVIEW_NEEDED`, v1.0)
 
 ### 04_media_prod
+- `EP01` — Đang chờ Pull Check Demo Package & xuất bản kịch bản Media (`c05`)
 
 ### Đã xuất bản
 | Task | Nền tảng | Link | Ngày đăng |

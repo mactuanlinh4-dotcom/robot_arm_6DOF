@@ -2,7 +2,7 @@
 task_id: "EP01"
 owner: "02_rnd"
 next_dept: "03_tech_demo"
-status: "REVIEW_NEEDED"
+status: "APPROVED"
 version: "v1.0"
 ---
 
