@@ -1,0 +1,10 @@
+{
+  "device": "Tesla T4",
+  "total_timesteps": 200000,
+  "training_time_s": 641.3,
+  "mean_final_dist_mm": 37.45,
+  "std_final_dist_mm": 52.67,
+  "mean_min_dist_mm": 36.22,
+  "mean_episode_reward": 741.44,
+  "reach_20mm_success_rate_pct": 75.0
+}

@@ -7,9 +7,11 @@ Tuân thủ 02_rnd/EP01_spec.md (§3.3, §4.3):
 from __future__ import annotations
 
 import argparse
+import io
 import json
 import sys
 import time
+import zipfile
 from pathlib import Path
 
 import matplotlib
@@ -18,6 +20,7 @@ import matplotlib.pyplot as plt
 import mujoco
 import numpy as np
 import rclpy
+import torch
 from builtin_interfaces.msg import Duration
 from rclpy.executors import SingleThreadedExecutor
 from rclpy.node import Node
@@ -37,7 +40,25 @@ from ur5e_reach_env import (  # noqa: E402
     JOINT_HIGH,
     JOINT_LOW,
     Q_HOME,
+    UR5eReachEnv,
 )
+
+
+def load_sac_cross_python(model_zip_path: Path, device: str = "cpu") -> SAC:
+    """Nạp trọng số policy.pth từ file zip của SB3 bất chấp khác biệt Python 3.12 (Colab) vs 3.10 (ROS 2 Humble)."""
+    dummy_env = UR5eReachEnv()
+    model = SAC(
+        "MlpPolicy",
+        dummy_env,
+        policy_kwargs={"net_arch": [256, 256]},
+        device=device,
+    )
+    with zipfile.ZipFile(model_zip_path, "r") as zf:
+        with zf.open("policy.pth") as f:
+            state_dict = torch.load(io.BytesIO(f.read()), map_location=device, weights_only=True)
+    model.policy.load_state_dict(state_dict)
+    model.policy.eval()
+    return model
 
 UR5E_JOINT_NAMES = [
     "shoulder_pan_joint",
@@ -104,7 +125,7 @@ class UR5eSACPolicyNode(Node):
         sim_node_ref: UR5eMuJoCoSimNode,
     ) -> None:
         super().__init__("ur5e_sac_policy_node")
-        self.policy = SAC.load(str(model_path), device="cpu")
+        self.policy = load_sac_cross_python(model_path, device="cpu")
         self.target_pos = target_pos.astype(np.float64)
         self.sim_node_ref = sim_node_ref
 

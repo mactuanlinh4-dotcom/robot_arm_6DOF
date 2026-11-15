@@ -3,15 +3,15 @@
   "subscribed_topic": "/joint_states (sensor_msgs/msg/JointState)",
   "published_topic": "/ur5e_joint_trajectory_controller/joint_trajectory (trajectory_msgs/msg/JointTrajectory)",
   "control_frequency_hz": 50,
-  "total_messages_exchanged": 150,
+  "total_messages_exchanged": 200,
   "target_pos_m": [
     0.25,
     0.45,
     0.42
   ],
   "initial_distance_mm": 392.23,
-  "final_distance_mm": 56.87,
-  "min_distance_mm": 57.48,
-  "mean_inference_latency_ms": 0.716,
-  "max_inference_latency_ms": 20.841
+  "final_distance_mm": 8.86,
+  "min_distance_mm": 8.9,
+  "mean_inference_latency_ms": 0.701,
+  "max_inference_latency_ms": 23.404
 }
