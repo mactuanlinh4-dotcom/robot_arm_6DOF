@@ -44,6 +44,11 @@ Bộ demo hoàn chỉnh thực hiện đúng theo Quy trình 7 bước (Bước 
 | `03_tech_demo/EP01/results/ep01_3d_trajectory.png` | Biểu đồ 3 quỹ đạo 3D của đầu gắp UR5e điều khiển bởi model Colab 200k steps (sai số `4.9 – 8.9 mm`) |
 | `03_tech_demo/EP01/results/ep01_ros2_closed_loop.png` | Biểu đồ vòng kín ROS 2 Humble @ $50\text{ Hz}$ với model Colab 200k steps (sai số xuyên qua ngưỡng `20 mm` xuống `8.86 mm`) |
 | `03_tech_demo/EP01/results/ros2_closed_loop_log.json` | Log kiểm chứng độ trễ suy luận (`0.701 ms`) và sai số vòng kín trên ROS 2 Humble |
+| `03_tech_demo/EP01/sim/render_mujoco_videos.py` | Script xuất trực tiếp 3 video mô phỏng 3D chân thực (HD `1280x720`, `50 FPS`, kèm HUD thông số) từ MuJoCo 3.17 Engine |
+| `03_tech_demo/EP01/sim/launch_interactive_viewer.py` | Script mở cửa sổ 3D tương tác trực tiếp (Interactive MuJoCo Viewer) để xoay camera bằng chuột và quay OBS |
+| `03_tech_demo/EP01/results/ep01_demo_01_untrained_vs_hacking.mp4` | Video 3D MuJoCo (10s): Cánh tay UR5e khi chưa học (vung ngẫu nhiên) vs. khi bị bẫy *Reward Hacking* (`403.09 mm`) |
+| `03_tech_demo/EP01/results/ep01_demo_02_colab200k_3targets.mp4` | Video 3D MuJoCo (12s): Model Colab Tesla T4 200k steps điều khiển UR5e vươn trúng 3 quả cầu mục tiêu 3D (đổi màu Đỏ $\to$ Xanh lá khi `< 20 mm`) |
+| `03_tech_demo/EP01/results/ep01_demo_03_ros2_humble_closed_loop.mp4` | Video 3D MuJoCo (4.4s): Vòng kín ROS 2 Humble @ $50\text{ Hz}$ điều khiển UR5e thời gian thực với HUD hiển thị bản tin & độ trễ |
 
 ## 5. Kết quả & Bằng chứng
 | Chỉ số đo đạc | Kỳ vọng (theo spec) | Thực tế đạt được | Bằng chứng (file) |

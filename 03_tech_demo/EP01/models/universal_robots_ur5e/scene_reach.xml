@@ -1,0 +1,28 @@
+<mujoco model="ur5e_reach_scene">
+  <include file="ur5e.xml"/>
+
+  <visual>
+    <headlight diffuse="0.65 0.65 0.65" ambient="0.2 0.2 0.2" specular="0.1 0.1 0.1"/>
+    <rgba haze="0.12 0.18 0.26 1"/>
+    <global azimuth="135" elevation="-22" offwidth="1280" offheight="720"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.18 0.28 0.42" rgb2="0.03 0.05 0.08" width="512" height="3072"/>
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.16 0.22 0.30" rgb2="0.10 0.14 0.20"
+      markrgb="0.45 0.55 0.65" width="300" height="300"/>
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.15"/>
+  </asset>
+
+  <worldbody>
+    <light pos="0 -1.2 2.2" dir="0 0.6 -0.8" diffuse="0.8 0.8 0.8"/>
+    <light pos="0.8 0.8 1.8" dir="-0.4 -0.4 -0.8" directional="true" diffuse="0.5 0.55 0.6"/>
+    <geom name="floor" size="0 0 0.05" type="plane" material="groundplane"/>
+
+    <!-- Quả cầu mục tiêu 3D (Mocap body để dịch chuyển linh hoạt tới các tọa độ đích) -->
+    <body name="target_marker" mocap="true" pos="0.25 0.45 0.42">
+      <geom name="target_core" type="sphere" size="0.022" rgba="1.0 0.18 0.18 0.92" contype="0" conaffinity="0"/>
+      <geom name="target_halo" type="sphere" size="0.038" rgba="1.0 0.45 0.15 0.28" contype="0" conaffinity="0"/>
+    </body>
+  </worldbody>
+</mujoco>

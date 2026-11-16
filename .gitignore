@@ -26,7 +26,8 @@ _bridge/flow_assets/**/*.webm
 _bridge/colab_jobs/**/*.npz
 _bridge/colab_jobs/**/*.h5
 
-# Media thô
+# Media thô (nhưng cho phép commit các video demo mô phỏng MuJoCo trong results/)
 *.mp4
+!03_tech_demo/**/results/*.mp4
 *.mov
 *.wav
