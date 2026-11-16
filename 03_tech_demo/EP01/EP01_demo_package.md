@@ -2,7 +2,7 @@
 task_id: "EP01"
 owner: "03_tech_demo"
 next_dept: "04_media_prod"
-status: "REVIEW_NEEDED"
+status: "APPROVED"
 version: "v1.1"
 ---
 
