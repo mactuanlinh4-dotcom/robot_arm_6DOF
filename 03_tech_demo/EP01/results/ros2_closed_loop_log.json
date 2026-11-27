@@ -12,6 +12,6 @@
   "initial_distance_mm": 392.23,
   "final_distance_mm": 8.86,
   "min_distance_mm": 8.9,
-  "mean_inference_latency_ms": 0.701,
-  "max_inference_latency_ms": 23.404
+  "mean_inference_latency_ms": 0.62,
+  "max_inference_latency_ms": 2.274
 }
